@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="shop-hero" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#e0e5d4"/>
+      <stop offset="1" stop-color="#c5d0ba"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0" x2="1">
+      <stop stop-color="#c77d5d"/>
+      <stop offset="1" stop-color="#a95f47"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="#faf6ee"/>
+  <rect width="1200" height="76" fill="#fffdf8"/>
+  <text x="54" y="49" fill="#34453a" font-family="Georgia,serif" font-size="24" letter-spacing="3">LITTLE EARTH</text>
+  <text x="620" y="46" fill="#65695e" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">OUR STORY</text>
+  <text x="760" y="46" fill="#65695e" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">THE GOOD STUFF</text>
+  <text x="1001" y="46" fill="#65695e" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">BAG (0)</text>
+  <rect y="76" width="1200" height="300" fill="url(#shop-hero)"/>
+  <text x="68" y="125" fill="#717a69" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">OBJECTS FOR SLOWER DAYS</text>
+  <text x="66" y="207" fill="#34463a" font-family="Georgia,serif" font-size="62" letter-spacing="-4">Keep good</text>
+  <text x="66" y="271" fill="#a96c52" font-family="Georgia,serif" font-size="64" font-style="italic" letter-spacing="-4">things close.</text>
+  <rect x="70" y="307" width="178" height="37" rx="1" fill="#445947"/>
+  <text x="88" y="330" fill="#fffdf7" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">MEET THE COLLECTION ↗</text>
+  <circle cx="894" cy="228" r="127" fill="#e6bc7e"/>
+  <path d="M845 365c4-56 1-89 21-132h91c20 43 17 76 21 132z" fill="#ae7357"/>
+  <path d="M900 233c-18-43-13-77 14-99 31 26 33 59 14 99" fill="#75876b"/>
+  <rect y="376" width="1200" height="324" fill="#f8f4ec"/>
+  <text x="68" y="420" fill="#656b60" font-family="Arial,sans-serif" font-size="11" letter-spacing="2">MADE SLOWLY, MADE TO LAST</text>
+  <g>
+    <rect x="68" y="444" width="320" height="178" fill="#e8dccb"/>
+    <rect x="440" y="444" width="320" height="178" fill="#e9ddd0"/>
+    <rect x="812" y="444" width="320" height="178" fill="#dbe0d2"/>
+    <path d="M188 578v-73c0-14 12-25 26-25h42c14 0 26 11 26 25v73c0 12-10 22-22 22h-50c-12 0-22-10-22-22z" fill="url(#clay)"/>
+    <path d="M276 518h22c21 0 24 42 0 42h-23" fill="none" stroke="#a95f47" stroke-width="11"/>
+    <ellipse cx="801" cy="517" rx="83" ry="15" fill="#d2c5ad" transform="rotate(-8 801 517)"/>
+    <path d="M716 509l16 75 131-2 17-78z" fill="#efeadf" stroke="#c9beaa" stroke-width="3"/>
+    <path d="M509 576h78v-82c0-12-10-22-22-22h-34c-12 0-22 10-22 22z" fill="#e2c893"/>
+    <path d="M531 470c-4-15 8-24 13-38 10 14 11 27 3 39" fill="#77866a"/>
+    <text x="228" y="558" fill="#f2dfc2" font-family="Georgia,serif" font-size="22" text-anchor="middle">LE</text>
+  </g>
+  <g fill="#74776d" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">
+    <text x="68" y="652">HAND-THROWN CERAMICS</text><text x="440" y="652">SMALL-BATCH HOME GOODS</text><text x="812" y="652">MADE TO BE KEPT</text>
+  </g>
+  <g fill="#35463b" font-family="Georgia,serif" font-size="18">
+    <text x="68" y="679">The Sunday mug · $38</text><text x="440" y="679">Evening light · $24</text><text x="812" y="679">Everyday linen · $56</text>
+  </g>
+</svg>

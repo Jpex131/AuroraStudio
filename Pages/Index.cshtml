@@ -1,0 +1,425 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Aurora Studios — Thoughtful websites, made for what’s next";
+}
+
+<div class="site-shell" id="top">
+    <header class="site-header">
+        <a class="wordmark" asp-page="/Index" aria-label="Aurora Studios home">
+            <svg class="wordmark-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                <circle class="wordmark-mark-bg" cx="20" cy="20" r="20" />
+                <path class="wordmark-mark-sun" d="M14 21a6 6 0 0 1 12 0v1H14z" />
+                <path class="wordmark-mark-flow" d="M8 24.5c4.2-2.4 8.4-2.4 12.2-.7s7.3 1.5 11.8-.9" />
+                <path class="wordmark-mark-flow wordmark-mark-flow-light" d="M9.5 29c4.1-1.5 7.6-1.4 10.9-.3 3.2 1 6.7 1 10.1-.2" />
+                <path class="wordmark-mark-horizon" d="M12 33h16" />
+            </svg>
+            <span>aurora <span class="wordmark-light">studios</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#work">Selected work</a>
+            <a href="#approach">Our approach</a>
+            <a href="#estimate">Estimate</a>
+        </nav>
+        <a class="header-cta" href="#contact" data-intent="call">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero section-wrap">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> Independent web design studio</p>
+                <h1>Good ideas<br />deserve a <em>great</em><br />place to live.</h1>
+                <p class="hero-lede">We design and build thoughtful websites for people doing meaningful things. Clear process, considered details, and a little more character.</p>
+                <div class="hero-actions">
+                    <a class="button button-dark" href="#contact" data-intent="quote">Tell us what you’re making <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="#work">Take a look around <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-note">
+                    <div class="avatar-stack" aria-hidden="true"><span>✳</span><span>✿</span><span>↗</span></div>
+                    <span>Small by design. Thoughtful by default.</span>
+                </div>
+            </div>
+
+            <div class="hero-art" id="hero-art">
+                <div class="hero-image-frame">
+                    <img class="hero-preview-image" src="/images/villa-solis.jpg" alt="Boutique villa website landing page concept with a coastal property and reservation controls" width="2400" height="1792" fetchpriority="high" />
+                </div>
+                <div class="hero-art-chip"><span class="hero-chip-dot"></span><span>VILLA SOLIS / BOOKING EXPERIENCE</span><b>STUDIO CONCEPT</b></div>
+                <div class="hero-float hero-booking-float" aria-hidden="true">
+                    <span class="hero-float-label">YOUR STUDIO / BOOKINGS</span>
+                    <strong>11:00 AM</strong>
+                    <span class="hero-float-note"><i></i> Appointment confirmed</span>
+                </div>
+                <div class="hero-float hero-progress-float" aria-hidden="true">
+                    <span>WEBSITE REFRESH</span>
+                    <strong>72%</strong>
+                    <i><b></b></i>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>STRATEGY &nbsp; / &nbsp; DESIGN &nbsp; / &nbsp; DEVELOPMENT</span>
+                <a href="#intro">SCROLL A LITTLE <span aria-hidden="true">↓</span></a>
+            </div>
+        </section>
+
+        <section class="service-marquee" aria-label="Studio services: strategy, design, development, bookings, shops, payments, and portals">
+            <div class="service-marquee__track" aria-hidden="true">
+                <div class="service-marquee__group">
+                    <span>Strategy</span><span class="service-marquee__star">✳</span>
+                    <span>Design</span><span class="service-marquee__star">✳</span>
+                    <span>Development</span><span class="service-marquee__star">✳</span>
+                    <span>Bookings</span><span class="service-marquee__star">✳</span>
+                    <span>Shops</span><span class="service-marquee__star">✳</span>
+                    <span>Payments</span><span class="service-marquee__star">✳</span>
+                    <span>Portals</span><span class="service-marquee__star">✳</span>
+                </div>
+                <div class="service-marquee__group">
+                    <span>Strategy</span><span class="service-marquee__star">✳</span>
+                    <span>Design</span><span class="service-marquee__star">✳</span>
+                    <span>Development</span><span class="service-marquee__star">✳</span>
+                    <span>Bookings</span><span class="service-marquee__star">✳</span>
+                    <span>Shops</span><span class="service-marquee__star">✳</span>
+                    <span>Payments</span><span class="service-marquee__star">✳</span>
+                    <span>Portals</span><span class="service-marquee__star">✳</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro section-wrap" id="intro">
+            <div class="section-kicker"><span>01</span><span>THE STUDIO</span></div>
+            <div class="intro-content">
+                <h2>Not another<br />website. <em>Your</em><br />next chapter.</h2>
+                <div class="intro-copy">
+                    <p class="large-copy">A good website should feel like you on your very best day.</p>
+                    <p>We partner with independent businesses and growing teams to turn the complicated stuff into an online home that feels unmistakably yours. From the first sketch to the final pixel, we make the whole thing feel a little less like work.</p>
+                    <a class="underlined-link" href="#approach">A little about how we work <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase-section" id="work">
+            <div class="section-wrap showcase-heading">
+                <div>
+                    <p class="eyebrow">REAL-WORLD WEBSITE CONCEPTS / STUDIO EXPLORATIONS</p>
+                    <h2>Real business needs.<br /><em>Original concepts.</em></h2>
+                </div>
+                <p>From a polished first impression to the useful details that keep your business moving.</p>
+            </div>
+            <div class="showcase-categories section-wrap" role="group" aria-label="Choose a website concept">
+                <button class="showcase-category" type="button" aria-pressed="false" data-showcase-index="0">Hospitality</button>
+                <button class="showcase-category" type="button" aria-pressed="false" data-showcase-index="1">Automotive</button>
+                <button class="showcase-category" type="button" aria-pressed="false" data-showcase-index="2">Architecture</button>
+                <button class="showcase-category is-active" type="button" aria-pressed="true" data-showcase-index="3">Music &amp; events</button>
+                <button class="showcase-category" type="button" aria-pressed="false" data-showcase-index="4">E-commerce</button>
+            </div>
+            <div class="showcase-viewport" aria-label="Website examples">
+                <div class="showcase-track" id="showcase-track" aria-live="polite">
+                    <article class="showcase-slide showcase-booking" aria-label="Villa Solis hospitality website concept">
+                        <div class="showcase-copy">
+                            <span class="showcase-overline">STUDIO CONCEPT 01 / HOSPITALITY</span>
+                            <h3>Where a getaway<br /><em>begins.</em></h3>
+                            <p>A serene digital home for a boutique stay, with a clear path from exploring the property to planning a visit.</p>
+                            <ul><li>Stay dates and availability</li><li>Room details and guest experiences</li><li>Reservation and enquiry flows</li></ul>
+                            <a class="showcase-link" href="#contact" data-intent="quote">Explore booking experiences <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="showcase-preview">
+                            <img class="showcase-image" src="/images/villa-solis.jpg" alt="Villa Solis luxury hotel website concept featuring a coastal property and reservation controls" width="2400" height="1792" loading="lazy" decoding="async" />
+                            <div class="preview-tag">VILLA SOLIS / HOSPITALITY CONCEPT</div>
+                        </div>
+                    </article>
+                    <article class="showcase-slide showcase-automotive" aria-label="Aureus Automobili vehicle configurator concept">
+                        <div class="showcase-copy">
+                            <span class="showcase-overline">STUDIO CONCEPT 02 / AUTOMOTIVE</span>
+                            <h3>Made to move.<br /><em>Made yours.</em></h3>
+                            <p>An immersive showroom where people can explore a model, compare finishes, and take the next step with confidence.</p>
+                            <ul><li>Interactive model and feature pages</li><li>Exterior and trim selections</li><li>Test-drive and enquiry requests</li></ul>
+                            <a class="showcase-link" href="#contact" data-intent="quote">Explore product experiences <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="showcase-preview">
+                            <img class="showcase-image" src="/images/aureus-automobili.jpg" alt="Aureus Automobili luxury car website concept with a vehicle configuration interface" width="2400" height="1792" loading="lazy" decoding="async" />
+                            <div class="preview-tag">AUREUS AUTOMOBILI / CONFIGURATOR CONCEPT</div>
+                        </div>
+                    </article>
+                    <article class="showcase-slide showcase-architecture" aria-label="Atelier Vera architecture portfolio concept">
+                        <div class="showcase-copy">
+                            <span class="showcase-overline">STUDIO CONCEPT 03 / ARCHITECTURE</span>
+                            <h3>Spaces shaped<br />by <em>light.</em></h3>
+                            <p>An editorial portfolio that gives each project room to breathe and helps the right clients find their way to you.</p>
+                            <ul><li>Immersive project galleries</li><li>Structured, easy-to-update case studies</li><li>Consultation and enquiry pathways</li></ul>
+                            <a class="showcase-link" href="#contact" data-intent="quote">Explore portfolio websites <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="showcase-preview">
+                            <img class="showcase-image" src="/images/atelier-vera.jpg" alt="Atelier Vera architecture website concept with an editorial layout and selected project gallery" width="2400" height="1792" loading="lazy" decoding="async" />
+                            <div class="preview-tag">ATELIER VERA / PORTFOLIO CONCEPT</div>
+                        </div>
+                    </article>
+                    <article class="showcase-slide showcase-events" aria-label="Velvet Echo music and events website concept">
+                        <div class="showcase-copy">
+                            <span class="showcase-overline">STUDIO CONCEPT 04 / MUSIC &amp; EVENTS</span>
+                            <h3>For nights<br />worth <em>remembering.</em></h3>
+                            <p>A distinctive home for the sound, the lineup, and the moments that bring your community together.</p>
+                            <ul><li>Event calendars and artist lineups</li><li>Ticketing and checkout integrations</li><li>Venue details and event updates</li></ul>
+                            <a class="showcase-link" href="#contact" data-intent="quote">Explore event websites <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="showcase-preview">
+                            <img class="showcase-image" src="/images/velvet-echo.jpg" alt="Velvet Echo music event website concept with concert listings, ticket links, and a dark editorial style" width="2400" height="1792" loading="lazy" decoding="async" />
+                            <div class="preview-tag">VELVET ECHO / EVENTS CONCEPT</div>
+                        </div>
+                    </article>
+                    <article class="showcase-slide showcase-shop" aria-label="Little Earth home goods online shop concept">
+                        <div class="showcase-copy">
+                            <span class="showcase-overline">STUDIO CONCEPT 05 / E-COMMERCE</span>
+                            <h3>A little shop<br />with <em>big</em> heart.</h3>
+                            <p>Give your products a beautiful place to live—and make browsing, buying, and managing orders feel straightforward.</p>
+                            <ul><li>Product catalogues and collections</li><li>Cart, checkout, and payment setup</li><li>Inventory and order workflows</li></ul>
+                            <a class="showcase-link" href="#contact" data-intent="quote">Explore online shops <span aria-hidden="true">↗</span></a>
+                        </div>
+                        <div class="showcase-preview">
+                            <img class="showcase-image" src="/images/concept-shop.svg" alt="Original Little Earth home goods shop concept showing an online storefront and product cards" width="1200" height="700" loading="lazy" decoding="async" />
+                            <div class="preview-tag">LITTLE EARTH / STOREFRONT CONCEPT</div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div class="showcase-controls section-wrap">
+                <p class="showcase-disclaimer">Studio concepts only—not commissioned client work or live sites. Functionality shown is illustrative; final scope depends on your project and chosen providers.</p>
+                <div class="carousel-controls">
+                    <span class="carousel-count" id="showcase-count" aria-live="polite">04 <i>/</i> 05</span>
+                    <button class="carousel-button" id="showcase-prev" type="button" aria-label="Previous website example">←</button>
+                    <button class="carousel-button" id="showcase-next" type="button" aria-label="Next website example">→</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="capabilities-section section-wrap" id="capabilities">
+            <div class="section-kicker"><span>02</span><span>THE RIGHT TOOLS FOR THE JOB</span></div>
+            <div class="capabilities-heading"><h2>Useful things,<br /><em>built in.</em></h2><p>Your website can do more than tell your story. We’ll help choose and connect the features that genuinely make your business easier to run.</p></div>
+            <div class="capability-grid">
+                <article class="capability-card">
+                    <div class="capability-card-inner">
+                        <div class="capability-face capability-front">
+                            <span class="capability-index">01 / SERVICE</span>
+                            <h3>Bookings &amp; calendars</h3>
+                            <p>Let people explore your services, choose a time, and book—with a calendar tool that fits your workflow.</p>
+                            <div class="capability-demo demo-booking" role="img" aria-label="Booking calendar preview with available appointment times">
+                                <div class="demo-window-bar"><i></i><i></i><i></i><span>YOUR STUDIO / BOOK A VISIT</span></div>
+                                <div class="booking-demo-body">
+                                    <div class="booking-demo-date"><span>THURSDAY</span><strong>18</strong><small>JUNE 2026</small></div>
+                                    <div class="booking-demo-slots"><span>Choose a time</span><b>09:30 AM</b><b class="selected-slot">11:00 AM <i>SELECTED</i></b><b>01:30 PM</b><b>03:00 PM</b></div>
+                                </div>
+                                <div class="demo-confirmation"><span>✓</span> YOUR TIME, YOURS</div>
+                            </div>
+                            <span class="capability-tags">APPOINTMENTS · AVAILABILITY · REMINDERS</span>
+                            <button class="capability-flip" type="button" aria-pressed="false">Project details <span aria-hidden="true">↗</span></button>
+                        </div>
+                        <div class="capability-face capability-back" aria-hidden="true" inert>
+                            <div class="capability-back-copy">
+                                <span>BOOKING EXPERIENCE</span>
+                                <h4>A smoother way to book.</h4>
+                                <p>Give every visitor a clear path from choosing a service to showing up at the right time.</p>
+                                <div class="capability-back-steps">
+                                    <div><b>01</b><span>Choose a service<small>Consultation · 30 minutes</small></span><i>✓</i></div>
+                                    <div><b>02</b><span>Pick a time<small>Live calendar availability</small></span><i>✓</i></div>
+                                    <div><b>03</b><span>Get a reminder<small>Confirmation and follow-up</small></span><i>✓</i></div>
+                                </div>
+                                <div class="capability-back-status"><i></i> Calendar connected and ready</div>
+                            </div>
+                            <button class="capability-flip" type="button" aria-pressed="true">Back to preview <span aria-hidden="true">↶</span></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="capability-card">
+                    <div class="capability-card-inner">
+                        <div class="capability-face capability-front">
+                            <span class="capability-index">02 / SERVICE</span>
+                            <h3>Small online shops</h3>
+                            <p>Product pages, a smooth checkout, and order management for a focused catalogue and growing business.</p>
+                            <div class="capability-demo demo-shop" role="img" aria-label="Online shop preview with a product collection and shopping bag">
+                                <div class="demo-window-bar"><i></i><i></i><i></i><span>FOLK GOODS / OBJECTS FOR HOME</span></div>
+                                <div class="shop-demo-title"><span>THE EVERYDAY EDIT</span><b>Thoughtful things, made to last.</b></div>
+                                <div class="shop-demo-products">
+                                    <div><span class="product-shape product-vase"></span><small>Studio vase</small><b>$38</b></div>
+                                    <div><span class="product-shape product-cup"></span><small>Sunday cup</small><b>$24</b></div>
+                                    <div><span class="product-shape product-bag"></span><small>Market tote</small><b>$32</b></div>
+                                </div>
+                                <div class="shop-demo-bag">YOUR BAG <b>01</b><span>VIEW BAG ↗</span></div>
+                            </div>
+                            <span class="capability-tags">PRODUCTS · CHECKOUT · ORDERS</span>
+                            <button class="capability-flip" type="button" aria-pressed="false">Project details <span aria-hidden="true">↗</span></button>
+                        </div>
+                        <div class="capability-face capability-back" aria-hidden="true" inert>
+                            <div class="capability-back-copy">
+                                <span>SMALL SHOP, SMOOTH FLOW</span>
+                                <h4>Everything in its right place.</h4>
+                                <p>A focused storefront keeps the product story clear from first look to checkout.</p>
+                                <div class="capability-order">
+                                    <span>RECENT ORDER <b>#1048</b></span>
+                                    <div><i class="order-swatch order-swatch-clay"></i><span>Sunday mug<small>Qty 1</small></span><b>$24</b></div>
+                                    <div><i class="order-swatch order-swatch-sage"></i><span>Studio vase<small>Qty 1</small></span><b>$38</b></div>
+                                    <strong><span>Order total</span><b>$62.00</b></strong>
+                                </div>
+                                <div class="capability-back-status"><i></i> Checkout is ready for your customers</div>
+                            </div>
+                            <button class="capability-flip" type="button" aria-pressed="true">Back to preview <span aria-hidden="true">↶</span></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="capability-card">
+                    <div class="capability-card-inner">
+                        <div class="capability-face capability-front">
+                            <span class="capability-index">03 / SERVICE</span>
+                            <h3>Payments &amp; checkout</h3>
+                            <p>Payment-provider integrations for cards and other supported methods, chosen around your customers and region.</p>
+                            <div class="capability-demo demo-payment" role="img" aria-label="Secure checkout preview showing a payment card and confirmed order">
+                                <div class="payment-card-art"><span>aurora / studios</span><i></i><b>•••• &nbsp; •••• &nbsp; •••• &nbsp; 2048</b><small>SECURE PAYMENT</small></div>
+                                <div class="payment-receipt"><span>PROJECT DEPOSIT</span><b>$480.00</b><small>Protected checkout</small><em>✓ &nbsp; PAYMENT READY</em></div>
+                                <div class="payment-lock">◇ &nbsp; ENCRYPTED CHECKOUT</div>
+                            </div>
+                            <span class="capability-tags">PROVIDER-LED · CLEARLY SCOPED</span>
+                            <button class="capability-flip" type="button" aria-pressed="false">Project details <span aria-hidden="true">↗</span></button>
+                        </div>
+                        <div class="capability-face capability-back" aria-hidden="true" inert>
+                            <div class="capability-back-copy">
+                                <span>PAYMENT, WITH CONFIDENCE</span>
+                                <h4>Simple on the surface. Secure underneath.</h4>
+                                <p>Connect a trusted provider and make every payment step feel clear.</p>
+                                <div class="capability-security">
+                                    <div><i>✓</i><span>Encrypted checkout<small>Protected payment details</small></span><b>READY</b></div>
+                                    <div><i>✓</i><span>Clear order summary<small>No surprises at checkout</small></span><b>READY</b></div>
+                                    <div><i>✓</i><span>Provider connection<small>Configured for your region</small></span><b>READY</b></div>
+                                </div>
+                                <div class="capability-payment-brands"><span>VISA</span><span>MC</span><span>APPLE PAY</span><span>+ MORE</span></div>
+                            </div>
+                            <button class="capability-flip" type="button" aria-pressed="true">Back to preview <span aria-hidden="true">↶</span></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="capability-card">
+                    <div class="capability-card-inner">
+                        <div class="capability-face capability-front">
+                            <span class="capability-index">04 / SERVICE</span>
+                            <h3>Custom features &amp; crypto</h3>
+                            <p>From client portals and automations to crypto payment integrations where supported—we’ll scope provider, network, and compliance needs before recommending an approach.</p>
+                            <div class="capability-demo demo-dashboard" role="img" aria-label="Client portal preview with project progress, deliverables, and connected tools">
+                                <div class="dashboard-top"><span>CLIENT SPACE</span><b>PROJECT OVERVIEW <i>● LIVE</i></b></div>
+                                <div class="dashboard-progress"><span>Website refresh</span><strong>72%</strong><i><b></b></i></div>
+                                <div class="dashboard-widgets"><div><small>NEXT MILESTONE</small><b>Design review</b><span>Thu, 18 June</span></div><div><small>FILES SHARED</small><b>08 <span>↗</span></b><span>All in one place</span></div></div>
+                                <div class="dashboard-integrations"><span>CONNECTED TOOLS</span><b>CALENDAR &nbsp; · &nbsp; PAYMENTS &nbsp; · &nbsp; API</b></div>
+                            </div>
+                            <span class="capability-tags">INTEGRATIONS · APIS · CUSTOM FLOWS</span>
+                            <button class="capability-flip" type="button" aria-pressed="false">Project details <span aria-hidden="true">↗</span></button>
+                        </div>
+                        <div class="capability-face capability-back" aria-hidden="true" inert>
+                            <div class="capability-back-copy">
+                                <span>MADE AROUND YOUR WORKFLOW</span>
+                                <h4>Your tools, working together.</h4>
+                                <p>Bring project updates, shared files, and connected services into one calm client space.</p>
+                                <div class="capability-flow">
+                                    <div><i>01</i><span>Client portal</span><b>Updates &amp; files</b></div>
+                                    <span class="capability-flow-link" aria-hidden="true">↔</span>
+                                    <div><i>02</i><span>Connected tools</span><b>Calendar &amp; payments</b></div>
+                                    <span class="capability-flow-link" aria-hidden="true">↔</span>
+                                    <div><i>03</i><span>Custom workflow</span><b>Built around you</b></div>
+                                </div>
+                                <div class="capability-back-status"><i></i> Integrations scoped to your needs</div>
+                            </div>
+                            <button class="capability-flip" type="button" aria-pressed="true">Back to preview <span aria-hidden="true">↶</span></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="approach section-wrap" id="approach">
+            <div class="section-kicker"><span>03</span><span>THE GOOD PART</span></div>
+            <div class="approach-head"><h2>Clear heads.<br /><em>Good work.</em></h2><p>No mystery process or vanishing act. Just a small, senior team that listens closely, makes the hard bits simple, and brings you along at every step.</p></div>
+            <div class="steps-grid">
+                <article class="step-card"><span class="step-number">01</span><div class="step-icon icon-spark">✳</div><h3>Get to know you</h3><p>We start with a real conversation about your people, your goals, and what “good” actually looks like for you.</p><span class="step-foot">A LITTLE LISTENING GOES A LONG WAY</span></article>
+                <article class="step-card"><span class="step-number">02</span><div class="step-icon icon-pencil">↗</div><h3>Find your direction</h3><p>We bring the story, structure, and visual direction together before we get precious about pixels.</p><span class="step-foot">THOUGHTFUL FROM THE FIRST SKETCH</span></article>
+                <article class="step-card"><span class="step-number">03</span><div class="step-icon icon-sun">☼</div><h3>Make it a reality</h3><p>We build, test, and polish your site together, then hand over the keys with everything you need to run it.</p><span class="step-foot">READY FOR WHAT COMES NEXT</span></article>
+            </div>
+        </section>
+
+        <section class="estimate-section" id="estimate">
+            <div class="section-wrap estimate-layout">
+                <div class="estimate-copy">
+                    <div class="section-kicker light-kicker"><span>04</span><span>LET’S TALK NUMBERS</span></div>
+                    <h2>A good place<br />to <em>start.</em></h2>
+                    <p>Every project is different, but a little clarity goes a long way. Share the basics and get a rough range to help you plan.</p>
+                    <div class="estimate-trust"><span>↗</span><p>No pressure. No awkward sales call.<br />Just a useful first conversation.</p></div>
+                </div>
+                <div class="estimate-card">
+                    <div class="estimate-card-head"><span>YOUR PROJECT, AT A GLANCE</span><span class="estimate-step">01 — 03</span></div>
+                    <label class="field-label" for="project-type">What are you looking to make?</label>
+                    <select id="project-type" class="estimate-select">
+                        <option value="landing">A landing page</option>
+                        <option value="business" selected>A multi-page website</option>
+                        <option value="commerce">An online store</option>
+                        <option value="refresh">A redesign or refresh</option>
+                    </select>
+                    <div class="range-label"><label class="field-label" for="page-count">Roughly how many pages?</label><output id="page-output" for="page-count">5 pages</output></div>
+                    <input id="page-count" class="page-slider" type="range" min="1" max="12" value="5" />
+                    <div class="range-limits"><span>1 PAGE</span><span>12 PAGES</span></div>
+                    <fieldset class="extras-field">
+                        <legend class="field-label">Anything extra on your wish list?</legend>
+                        <label class="check-option"><input type="checkbox" name="extras" value="copy"><span class="fake-check"></span>Copywriting support</label>
+                        <label class="check-option"><input type="checkbox" name="extras" value="brand"><span class="fake-check"></span>Brand identity</label>
+                        <label class="check-option"><input type="checkbox" name="extras" value="cms"><span class="fake-check"></span>Easy-to-update content</label>
+                    </fieldset>
+                    <div class="estimate-result">
+                        <div><span>YOUR EARLY ESTIMATE</span><strong id="estimate-range">$4,500 – $6,100</strong></div>
+                        <span class="estimate-spark" aria-hidden="true">✳</span>
+                    </div>
+                    <p class="estimate-disclaimer">A starting range, not a formal quote. We’ll confirm the details together.</p>
+                    <a class="button button-coral" href="#contact" data-intent="quote">Tell us about your project <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-wrap" id="contact">
+            <div class="contact-heading">
+                <div class="section-kicker"><span>05</span><span>YOUR NEXT MOVE</span></div>
+                <h2>Have a good<br /><em>feeling?</em></h2>
+                <p>Tell us what you have in mind. We’ll get back to you within two working days with a thoughtful reply and a few next steps.</p>
+                <a class="contact-email" href="mailto:@Model.ContactEmail">@Model.ContactEmail <span aria-hidden="true">↗</span></a>
+            </div>
+            <form class="contact-form" id="inquiry-form" data-contact-email="@Model.ContactEmail">
+                <div class="form-intro"><span>NO BIG BRIEF NEEDED.</span><span>JUST SAY HELLO.</span></div>
+                <div class="form-row">
+                    <label>Your name<input name="name" autocomplete="name" placeholder="How should we call you?" required /></label>
+                    <label>Your email<input name="email" type="email" autocomplete="email" placeholder="you@somewhere.com" required /></label>
+                </div>
+                <label>What can we help with?
+                    <select name="intent" id="inquiry-intent">
+                        <option value="quote">I’d like a project estimate</option>
+                        <option value="call">I’d like to book a 20-minute intro call</option>
+                    </select>
+                </label>
+                <label class="preferred-time" id="preferred-time-field" hidden>When works well for you?<input name="preferredTime" placeholder="A day or time that suits you" /></label>
+                <label>A little about your project<textarea name="brief" rows="3" placeholder="What are you dreaming up? Anything is a good place to start." required></textarea></label>
+                <button class="button button-dark form-submit" type="submit">Send us a note <span aria-hidden="true">↗</span></button>
+                <p class="form-note" id="form-note" aria-live="polite">Your email app will open with your note ready to send.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+        <a class="wordmark footer-wordmark" asp-page="/Index" aria-label="Aurora Studios home">
+            <svg class="wordmark-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                <circle class="wordmark-mark-bg" cx="20" cy="20" r="20" />
+                <path class="wordmark-mark-sun" d="M14 21a6 6 0 0 1 12 0v1H14z" />
+                <path class="wordmark-mark-flow" d="M8 24.5c4.2-2.4 8.4-2.4 12.2-.7s7.3 1.5 11.8-.9" />
+                <path class="wordmark-mark-flow wordmark-mark-flow-light" d="M9.5 29c4.1-1.5 7.6-1.4 10.9-.3 3.2 1 6.7 1 10.1-.2" />
+                <path class="wordmark-mark-horizon" d="M12 33h16" />
+            </svg>
+            <span>aurora <span class="wordmark-light">studios</span></span>
+        </a>
+        <span>Thoughtful websites for what’s next.</span>
+        <span>© @DateTime.Now.Year AURORA STUDIOS</span>
+        <a href="#top" class="back-top" aria-label="Back to top">↑</a>
+    </footer>
+</div>
